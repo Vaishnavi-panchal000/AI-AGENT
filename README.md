@@ -33,6 +33,16 @@ The main goal is to make newsletter planning faster, smarter, and more efficient
 - Workflow Automation Platform
 - AI Prompt Engineering
 
+## 🎥 Project Demo
+
+## 🎥 Project Demo
+
+Watch the working demonstration of my AI-Powered Automated Newsletter Agent.
+
+[▶️ Click Here to View the AI Agent Demo](https://github.com/Vaishnavi-panchal000/AI-AGENT/blob/main/N8N%20Agent.mp4)
+
+
+
 ## 📚 Learning Outcomes
 
 - Learned the fundamentals of AI Agent development.
